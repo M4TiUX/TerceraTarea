@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diseño Web Responsivo</title>
+    <link rel="stylesheet" href="recursos/CSS/default.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <header id="wrs-header">
+        <h1 class="wrs-title">WRS</h1>
+        <nav class="wrs-nav">
+            <ul class="wrs-list">
+                <li class="wrs-item"><a href="#welcome">Home</a></li>
+                <li class="wrs-item"><a href="#web-responsive">Diseño web responsivo</a></li>
+                <li class="wrs-item"><a href="#viewport">Viewport</a></li>
+                <li class="wrs-item"><a href="#Media-Queries">Media Querries</a></li>
+                <li class="wrs-item"><a href="#Bootstrap">Bootstrap 5</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="welcome">
+            <article class="wrs-content">
+                <p>Acerca de un Diseño Web Responsivo</p>
+                <p>Se presentará información acerca de porqué se considera un sitio web a uno responsivo,
+                    además de los que es Viewport, Media Queries y Bootstrap 5
+                </p>
+            </article>
+        </section>
+
+        <section id="web-responsive">
+            <h2 class="wrs-title">Diseño Web Responsivo</h2>
+            <article class="wrs-content container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 pe-lg-4">
+                        <p>
+                            En la actualidad, el diseño web responsivo es un elemento fundamental en el desarrollo de
+                            sitios
+                            web debido a la gran
+                            diversidad de dispositivos utilizados para acceder a Internet, como teléfonos inteligentes,
+                            tabletas, laptops y
+                            computadoras de escritorio. Este enfoque permite que una página web se adapte
+                            automáticamente al
+                            tamaño y resolución
+                            de la pantalla, garantizando que el contenido sea legible, funcional y visualmente atractivo
+                            sin
+                            importar
+                            el dispositivo. <br>
+                            La importancia del diseño responsivo radica en varios factores:
+                        </p>
+                        <ul class="wrs-list">
+                            <li><b>Primer lugar:</b> Mejora la accesibilidad, ya que facilita que los
+                                usuarios naveguen cómodamente sin tener que hacer zoom o desplazarse
+                                horizontalmente.</li>
+                            <li><b>Segundo lugar:</b> Contribuye a una mejor optimización para motores de
+                                búsqueda (SEO), dado que los buscadores priorizan sitios
+                                adaptables a dispositivos móviles.</li>
+                            <li><b>Tercer lugar:</b> Reduce costos de desarrollo y mantenimiento al evitar
+                                la creación de versiones separadas para cada tipo
+                                de dispositivo.</li>
+                        </ul>
+                        <p>
+                            Entre los principios fundamentales del diseño adaptable se encuentra el uso de estructuras
+                            flexibles, como rejillas o layouts que permiten reorganizar el
+                            contenido según el espacio disponible. Otro principio importante es el empleo de imágenes y
+                            elementos escalables, que se ajustan sin perder calidad ni
+                            afectar el rendimiento. comprender y aplicar los principios del diseño adaptable es clave
+                            para
+                            responder a la diversidad tecnológica y social del mundo actual.
+                            Este enfoque no solo mejora la funcionalidad de los sistemas digitales, sino que también
+                            promueve experiencias más equitativas, accesibles y satisfactorias
+                            para todos los usuarios.
+                        </p>
+                    </div>
+                    <div class="col-lg-6 text-center">
+                        <img src="recursos/img/Breakpoints.png" alt="Sobre DRS" class="img-fluid">
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <section id="viewport">
+            <h2 class="wrs-title">Viewport</h2>
+            <article class="wrs-content">
+                <img src="recursos/img/viewport.jpg" alt="Sobre Viewport" class="wrs-img">
+                <div class="wrs-content-text">
+                    <p>El viewport es el área visible de una página web en la pantalla del usuario y cumple un papel
+                        fundamental en la correcta visualización del contenido en
+                        diferentes dispositivos. Su configuración permite que un sitio se adapte al tamaño de la
+                        pantalla, evitando problemas como textos demasiado pequeños o
+                        diseños desordenados en teléfonos móviles o tabletas.</p>
+                    <p>Mediante el uso de la etiqueta meta viewport en HTML, los desarrolladores pueden controlar
+                        aspectos como el ancho de la página y la escala inicial de
+                        visualización. Una configuración común establece que el ancho del sitio coincida con el ancho
+                        del dispositivo, lo que facilita que el diseño responsivo
+                        funcione correctamente tanto en dispositivos móviles como en computadoras de escritorio.</p>
+                    <p>Comprender cómo configurar y utilizar el viewport es esencial para asegurar una experiencia de
+                        usuario adecuada, ya que influye directamente en la legibilidad,
+                        la navegación y la interacción con el contenido. Su correcta implementación contribuye a que los
+                        sitios web se visualicen de forma clara, accesible y
+                        profesional en cualquier entorno digital.</p>
+                </div>
+            </article>
+        </section>
+
+        <section id="Media-Queries">
+            <h2 class="wrs-title">Media Queries</h2>
+            <article class="wrs-content">
+                <div class="wrs-content-text">
+                    <p class="tipo1">Las media queries son una herramienta fundamental en el diseño web responsivo, ya que permiten
+                        adaptar la apariencia de un sitio según las características
+                        del dispositivo desde el cual se accede, como el ancho de la pantalla, la resolución o la
+                        orientación. Gracias a su uso, es posible modificar estilos,
+                        reorganizar elementos y mejorar la legibilidad del contenido para ofrecer una experiencia óptima
+                        en teléfonos, tabletas y computadoras.</p>
+                    <p class="tipo1">Profundizar en su uso implica comprender cómo aplicar reglas CSS condicionales que activan
+                        diferentes estilos según el tamaño del viewport. Por ejemplo,
+                        se pueden cambiar columnas a una sola columna en pantallas pequeñas, ajustar tamaños de texto o
+                        reorganizar menús de navegación para facilitar la
+                        interacción en dispositivos móviles.</p>
+                        <img src="recursos/img/mediaQueries.png" alt="Sobre Media-Queries" class="wrs-img">
+                    <p>Ejemplos prácticos incluyen la adaptación del diseño al reducir el ancho de pantalla, como en el
+                        siguiente caso:</p>
+                    <pre>
+                        <code>
+                            @media (max-width: 768px) {
+                              body {
+                                font-size: 14px;
+                              }
+                            .container {
+                              flex-direction: column;
+                              }
+                            }
+                        </code>
+                    </pre>
+                    <p>Este tipo de implementación permite construir interfaces flexibles y accesibles, asegurando que
+                        el sitio mantenga su funcionalidad y estética en
+                        distintos contextos de uso. En conclusión, las media queries son esenciales para desarrollar
+                        diseños web modernos, adaptables y centrados en el usuario.</p>
+                </div>
+            </article>
+        </section>
+
+        <section id="Bootstrap">
+            <h2 class="wrs-title">Bootstrap</h2>
+            <article class="wrs-content">
+                <div class="wrs-content-text">
+                    <p>Bootstrap 5 es un framework de desarrollo web basado en HTML, CSS y JavaScript que facilita la
+                        creación de sitios modernos y responsivos. Proporciona
+                        estilos predefinidos, componentes interactivos y un sistema de diseño flexible que permite
+                        adaptar las interfaces a diferentes tamaños de pantalla sin
+                        tener que programar todo desde cero. Su uso consiste en incluir sus archivos mediante CDN o
+                        descarga local y aplicar sus clases en los elementos HTML
+                        para aprovechar sus funcionalidades.</p>
+                    <p>Dentro de Bootstrap 5 existen componentes esenciales que apoyan el diseño responsivo:</p>
+                    <ul class="wrs-list">
+                        <li class="wrs-item"><b>Containers:</b> Son contenedores que organizan y alinean el contenido del
+                            sitio. Pueden ser fijos o fluidos, ajustándose
+                            automáticamente al ancho de la pantalla para mantener una estructura ordenada.</li>
+                        <li class="wrs-item"><b>Grid System:</b> Es un sistema de cuadrícula basado en filas y columnas
+                            que permite distribuir los elementos de forma flexible.
+                            Facilita crear diseños adaptables al dividir la página en secciones que cambian según el
+                            tamaño del dispositivo.</li>
+                        <li class="wrs-item"><b>Flex:</b> Utiliza flexbox para alinear y distribuir elementos dentro de
+                            un contenedor, ayudando a construir interfaces dinámicas y
+                            adaptables con un control preciso sobre la posición y el espacio entre componentes.</li>
+                        <li class="wrs-item"><b>Carousel:</b> Es un componente interactivo que permite mostrar imágenes o
+                            contenido en forma de presentación deslizante, útil
+                            para destacar información relevante de manera visual y dinámica.</li>
+                        <li class="wrs-item"><b>Navbar:</b> Es una barra de navegación adaptable que facilita el acceso a
+                            diferentes secciones del sitio. Se ajusta automáticamente
+                            en pantallas pequeñas, convirtiéndose en un menú colapsable que mejora la experiencia del
+                            usuario.</li>
+                    </ul>
+                    <p>En conjunto, estos componentes hacen de Bootstrap 5 una herramienta poderosa para el desarrollo
+                        web moderno, permitiendo crear interfaces
+                        organizadas, funcionales y accesibles en múltiples dispositivos.</p>
+                </div>
+                <ul class="wrs-lista-bootstrap-img">
+                    <li class="wrs-item">
+                        <img src="recursos/img/containers.png" alt="Sobre Containers" class="wrs-img">
+                        <b>Containers</b>
+                    </li>
+                    <li class="wrs-item">
+                        <img src="recursos/img/Grid System.png" alt="Sobre Grid" class="wrs-img">
+                        <b>Grid</b>
+                    </li>
+                    <li class="wrs-item">
+                        <img src="recursos/img/bootstrap-felx-thumbnail.png" alt="Sobre Flex" class="wrs-img">
+                        <b>Flex</b>
+                    </li>
+                    <li class="wrs-item">
+                        <img src="recursos/img/Carousel.jpg" alt="Sobre Carousel" class="wrs-img">
+                        <b>Carousel</b>
+                    </li>
+                    <li class="wrs-item">
+                        <img src="recursos/img/Navbar.png" alt="Sobre Navbar" class="wrs-img">
+                        <b>Navbar</b>
+                    </li>
+                </ul>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-top">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>WRS</h3>
+                    <p>Diseño Web Responsivo</p>
+                    <p><b>Copyright Costa Rica</b></p>
+                </div>
+                <div class="footer-column">
+                    <h4>Links</h4>
+                    <ul>
+                        <li><a href="#welcome">Inicio</a></li>
+                        <li><a href="#web-responsive">Web Responsive</a></li>
+                        <li><a href="#viewport">Viewport</a></li>
+                        <li><a href="#Media-Queries">Media Queries</a></li>
+                        <li><a href="#Bootstrap">Bootstrap</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Contacto</h4>
+                    <p>Alajuela, Costa Rica
+                        <strong>Teléfono:</strong> +506 5462-6985
+                        <strong>Email:</strong> contacteconnosotros6@gmail.com
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
